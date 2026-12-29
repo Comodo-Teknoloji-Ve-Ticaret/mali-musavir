@@ -1,0 +1,55 @@
+{
+ "_not": "Sitedeki TÜM tutar, oran ve tarihler buradadır. Değiştirdikten sonra: python3 kaynak/build.py. durum: resmi | tahmini | bekleniyor. Bekleyen değer açıklanınca deger alanını doldurup durumu resmi yapın.",
+ "guncelleme": "2026-12-29",
+ "kaynaklar": {
+  "au2027": {"ad": "Asgari Ücret Tespit Komisyonu Kararı", "url": "https://www.muhasebetr.com/muhasebeyazilari/guncelmevzuat/mevzuat_oku.php?mevzuat_id=7286"},
+  "au": {"ad": "MuhasebeTR, asgari ücret", "url": "https://www.muhasebetr.com/asgari-ucret/"},
+  "sgk": {"ad": "MuhasebeTR, SGK taban ve tavan", "url": "https://www.muhasebetr.com/sgk-tavan-ve-taban-ucretleri/"},
+  "sgk82": {"ad": "5510 sayılı Kanun md. 82, asgari ücretin 9 katı", "url": "https://www.muhasebetr.com/sgk-tavan-ve-taban-ucretleri/"},
+  "kidem": {"ad": "MuhasebeTR, kıdem tazminatı tavanı", "url": "https://www.muhasebetr.com/kidem-tazminati-tavani/"},
+  "gv": {"ad": "MuhasebeTR, gelir vergisi tarifesi", "url": "https://www.muhasebetr.com/gelir-vergisi-dilimleri/"},
+  "ey": {"ad": "EY Türkiye, %27,83 yeniden değerleme ile hesap", "url": "https://www.ey.com/tr_tr/insights/tax/2027-vergiler-istisnalar-sinirlar"},
+  "kv": {"ad": "MuhasebeTR, 2027 şirket vergi oranları", "url": "https://www.muhasebetr.com/yazarlarimiz/evrenozmen/0415/"},
+  "temettu": {"ad": "Vergi Merkezi, kâr payı beyan sınırı", "url": "https://vergimerkezi.com.tr/kar-payi-beyan-siniri-2026"},
+  "sermaye": {"ad": "Resmî Gazete, 17.10.2026", "url": "https://www.resmigazete.gov.tr/eskiler/2026/10/20261017-12.htm"},
+  "is": {"ad": "4857 sayılı İş Kanunu md. 17", "url": "https://www.mevzuat.gov.tr"},
+  "tcmb": {"ad": "TCMB", "url": "https://www.tcmb.gov.tr/kurlar/kurlar_tr.html"}
+ },
+ "yil": {
+  "2026": {
+   "asgariBrut": {"deger": 33030, "durum": "resmi", "kaynak": "au"},
+   "asgariNet": {"deger": 28075.5, "durum": "resmi", "kaynak": "au"},
+   "sgkTavan": {"deger": 297270, "durum": "resmi", "kaynak": "sgk"},
+   "kurumlar": {"oran": 0.25, "durum": "resmi", "kaynak": "kv"},
+   "tarife": {"durum": "resmi", "kaynak": "gv", "ucret": [[190000, 0.15], [400000, 0.2], [1500000, 0.27], [5300000, 0.35], [null, 0.4]], "diger": [[190000, 0.15], [400000, 0.2], [1000000, 0.27], [5300000, 0.35], [null, 0.4]]}
+  },
+  "2027": {
+   "asgariBrut": {"deger": 42966, "durum": "resmi", "kaynak": "au2027"},
+   "asgariNet": {"deger": 36521.1, "durum": "resmi", "kaynak": "au"},
+   "sgkTavan": {"deger": 386694, "durum": "resmi", "kaynak": "sgk82"},
+   "kurumlar": {"oran": 0.25, "durum": "resmi", "kaynak": "kv"},
+   "tarife": {"durum": "tahmini", "kaynak": "ey", "ucret": [[240000, 0.15], [500000, 0.2], [1900000, 0.27], [6700000, 0.35], [null, 0.4]]}
+  }
+ },
+ "asgariGunluk2027": 1432.2,
+ "kidemTavani": [
+  {"bas": "2027-01-01", "bit": "2027-06-30", "deger": null, "durum": "bekleniyor", "kaynak": "kidem"},
+  {"bas": "2026-07-01", "bit": "2026-12-31", "deger": 73729.87, "durum": "resmi", "kaynak": "kidem"},
+  {"bas": "2026-01-01", "bit": "2026-06-30", "deger": 64948.77, "durum": "resmi", "kaynak": "kidem"},
+  {"bas": "2025-07-01", "bit": "2025-12-31", "deger": 53919.68, "durum": "resmi", "kaynak": "kidem"},
+  {"bas": "2025-01-01", "bit": "2025-06-30", "deger": 46655.43, "durum": "resmi", "kaynak": "kidem"}
+ ],
+ "oran": {"sgkIsci": 0.14, "issizlikIsci": 0.01, "issizlikIsveren": 0.02, "damga": 0.00759, "stopaj": 0.15, "uretimKurumlar": 0.125, "yenidenDegerleme": 0.2783,
+  "isveren": [[0.2175, "%21,75 (teşviksiz)"], [0.1975, "%19,75 (2 puan indirimli)"], [0.1675, "%16,75 (imalat, 5 puan indirimli)"]],
+  "kdv": [0.2, 0.1, 0.01], "tevkifat": [2, 3, 4, 5, 7, 9, 10]},
+ "temettuSinir": {"yil": 2026, "deger": 400000, "kaynak": "temettu"},
+ "sermaye": {"limited": 50000, "anonim": 250000, "son": "2027-12-31"},
+ "kur": {"tarih": "2026-12-29", "satir": [["Dolar", 51.5575, 51.6504], ["Euro", 55.0729, 55.1721], ["Sterlin", 65.7081, 66.0506]]},
+ "takvim": {
+  "yil": 2027,
+  "tatil": ["01-01", "03-09", "03-10", "03-11", "04-23", "05-01", "05-16", "05-17", "05-18", "05-19", "07-15", "08-30", "10-29"],
+  "aylik": [[26, "Muhtasar ve Prim Hizmet Beyannamesi", "Vergi"], [28, "KDV Beyannamesi", "KDV"], [31, "SGK prim ödemesi", "SGK"]],
+  "tekil": [["01-31", "Motorlu Taşıtlar Vergisi 1. taksit", "2027", "Vergi"], ["02-17", "Geçici Vergi Beyannamesi", "2026 4. dönem", "Vergi"], ["03-31", "Yıllık Gelir Vergisi Beyannamesi", "2026 gelirleri, 1. taksit", "Vergi"], ["04-30", "Kurumlar Vergisi Beyannamesi", "2026 hesap dönemi", "Vergi"], ["05-17", "Geçici Vergi Beyannamesi", "2027 1. dönem", "Vergi"], ["07-31", "Gelir Vergisi 2. taksit", "2026 gelirleri", "Vergi"], ["07-31", "Motorlu Taşıtlar Vergisi 2. taksit", "2027", "Vergi"], ["08-17", "Geçici Vergi Beyannamesi", "2027 2. dönem", "Vergi"], ["11-17", "Geçici Vergi Beyannamesi", "2027 3. dönem", "Vergi"]],
+  "ek": [["2026-12-31", "SGK prim ödemesi", "Kasım 2026 dönemi", "SGK"]]
+ }
+}

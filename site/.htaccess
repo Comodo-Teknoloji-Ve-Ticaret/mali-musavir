@@ -1,0 +1,9 @@
+DirectoryIndex index.html
+RewriteEngine On
+RewriteCond %{QUERY_STRING} (^|&)haber_id=5(&|$)
+RewriteRule ^duyurular/haber_oku\.php$ /duyurular/sirketlerle-ilgili-ozel-vergi-avantajlari.html? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)haber_id=4(&|$)
+RewriteRule ^duyurular/haber_oku\.php$ /duyurular/vergi-borcundan-dolayi-ucret-haczi.html? [R=301,L]
+RewriteCond %{QUERY_STRING} (^|&)haber_id=3(&|$)
+RewriteRule ^duyurular/haber_oku\.php$ /duyurular/imha-olunan-mallarin-girdi-kdvsi.html? [R=301,L]
+RewriteRule ^mukellef/haber_oku\.php$ /mukellef/? [R=301,L]
